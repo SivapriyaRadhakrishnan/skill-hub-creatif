@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand: #f21832;
+  --color-brand-dark: #d10f27;
+  --color-ink: #111111;
+  --color-muted: #666666;
+  --color-blush: #fdf0f2;
+  --color-line: #ececec;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --shadow-soft: 0 10px 30px -12px rgb(17 17 17 / 0.12);
+  --shadow-brand: 0 14px 30px -12px rgb(242 24 50 / 0.55);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+  ::selection {
+    background: rgb(242 24 50 / 0.15);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+  .eyebrow {
+    @apply flex items-center gap-4 text-xs font-semibold tracking-[0.28em] text-ink uppercase sm:text-sm;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply block h-0.5 w-10 rounded-full bg-brand;
+  }
+}
