@@ -30,16 +30,10 @@ export default function Hero() {
         <svg className="absolute inset-x-0 bottom-0 h-44 w-full" viewBox="0 0 1440 180" preserveAspectRatio="none">
           <path d="M0 58 C210 8 360 72 570 76 C850 82 1050 46 1440 112 L1440 180 L0 180 Z" fill="#FFF0F2" />
         </svg>
+        <svg className="absolute inset-x-0 bottom-0 z-10 h-44 w-full" viewBox="0 0 1440 180" preserveAspectRatio="none">
+          <path d="M0 168 C210 157 390 174 590 169 C860 163 1110 177 1440 164" fill="none" stroke="#F21832" strokeOpacity="0.48" strokeWidth="2" />
+        </svg>
       </div>
-
-      <svg
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-30 h-44 w-full"
-        viewBox="0 0 1440 180"
-        preserveAspectRatio="none"
-      >
-        <path d="M0 58 C210 8 360 72 570 76 C850 82 1050 46 1440 112" fill="none" stroke="#F21832" strokeOpacity="0.5" strokeWidth="2" />
-      </svg>
 
       <div className="container-x relative z-20 flex min-h-svh flex-col items-center pt-28 pb-0 text-center sm:pt-32 lg:h-full lg:min-h-0 lg:pt-32">
         <motion.p
