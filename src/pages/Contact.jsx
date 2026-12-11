@@ -105,7 +105,7 @@ export default function Contact() {
                 Get in touch
               </h2>
               <p data-reveal className="mt-3 text-muted">
-                Creatif SkillHub is powered by {SITE.parentCompany}.
+                Creatif Business School is powered by {SITE.parentCompany}.
               </p>
               <ul data-reveal-group className="mt-10 space-y-4">
                 {details.map(({ icon: IconCmp, label, value, href }) => {

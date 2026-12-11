@@ -23,7 +23,7 @@ export default function PageTransition({ title, children }) {
   }, [pathname, hash])
 
   useEffect(() => {
-    document.title = title ? `${title} | Creatif SkillHub` : 'Creatif SkillHub | Learn • Create • Grow'
+    document.title = title ? `${title} | Creatif Business School` : 'Creatif Business School | Learn • Create • Grow'
   }, [title])
 
   // Re-measure trigger positions once the page and its images have settled.

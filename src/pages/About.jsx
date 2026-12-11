@@ -53,7 +53,7 @@ export default function About() {
                 transition={{ duration: 0.8, ease: EASE, delay: 0.18 }}
                 className="text-4xl leading-[1.05] font-extrabold tracking-[-0.03em] text-balance sm:text-5xl lg:text-6xl"
               >
-                About Creatif <span className="text-brand">SkillHub.</span>
+                About Creatif <span className="text-brand">Business School.</span>
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}

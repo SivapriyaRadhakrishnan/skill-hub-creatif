@@ -1,4 +1,4 @@
-// About page + "Why Creatif SkillHub?" content.
+// About page + "Why Creatif Business School?" content.
 // Mission / vision / approach copy is draft wording for review.
 import classroom from '../assets/images/about-classroom.webp'
 import mentoring from '../assets/images/about-mentoring.webp'
@@ -6,10 +6,10 @@ import handsOn from '../assets/images/about-handson.webp'
 import learners from '../assets/images/about-learners.webp'
 
 export const WHY = {
-  eyebrow: 'Why Creatif SkillHub?',
+  eyebrow: 'Why Creatif Business School?',
   title: 'Learning designed for real-world results.',
   description:
-    'Creatif SkillHub is the learning platform of Creatif Digital Solutions — built around the skills our own teams use every day.',
+    'Creatif Business School is the learning platform of Creatif Digital Solutions — built around the skills our own teams use every day.',
   items: [
     {
       title: 'Practical Learning',
@@ -37,17 +37,17 @@ export const WHY = {
 export const ABOUT = {
   header: {
     eyebrow: 'About Us',
-    title: 'About Creatif SkillHub',
+    title: 'About Creatif Business School',
     intro:
-      'Creatif SkillHub is the learning platform powered by Creatif Digital Solutions — created to help learners build practical, future-ready skills in marketing, design, technology and entrepreneurship.',
+      'Creatif Business School is the learning platform powered by Creatif Business School — created to help learners build practical, future-ready skills in marketing, design, technology and entrepreneurship.',
     image: classroom,
-    imageAlt: 'A Creatif SkillHub session in progress with learners gathered around a conference table',
+    imageAlt: 'A Creatif Business School session in progress with learners gathered around a conference table',
   },
   whoWeAre: {
     eyebrow: 'Who We Are',
     title: 'Built by a team that works in the industry.',
     paragraphs: [
-      'Creatif SkillHub is part of Creatif Digital Solutions. Our courses draw on the same marketing, design and development work our teams deliver every day.',
+      'Creatif Business School is part of Creatif Digital Solutions. Our courses draw on the same marketing, design and development work our teams deliver every day.',
       'We bring that experience into the classroom so learners understand not just the tools, but how real work gets done.',
     ],
     image: mentoring,

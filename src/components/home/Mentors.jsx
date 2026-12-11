@@ -84,6 +84,12 @@ export default function Mentors() {
             const offset = wrappedOffset(index, activeIndex, MENTORS.length)
             const distance = Math.abs(offset)
             const active = offset === 0
+
+            // Keep the displayed cards mirrored around the active card. With
+            // an even number of mentors, the opposite card sits three places
+            // away and has no matching position on the other side.
+            if (distance > 2) return null
+
             const size =
               distance === 0
                 ? 'h-[390px] w-[min(292px,calc(100vw-3.5rem))] sm:h-[400px] sm:w-[280px] xl:h-[420px] xl:w-[300px]'

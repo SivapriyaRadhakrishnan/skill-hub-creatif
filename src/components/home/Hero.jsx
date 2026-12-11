@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="relative isolate min-h-svh bg-white text-[#171717] lg:h-svh lg:min-h-[820px]"
+      className="hero-section relative isolate min-h-svh bg-white text-[#171717] lg:h-[calc(100svh-54px)] lg:min-h-0"
     >
       {/* Soft blush accents and the delicate dots that frame the hero copy. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
@@ -35,7 +35,7 @@ export default function Hero() {
         </svg>
       </div>
 
-      <div className="container-x relative z-20 flex min-h-svh flex-col items-center pt-28 pb-0 text-center sm:pt-32 lg:h-full lg:min-h-0 lg:pt-32">
+      <div className="container-x relative z-20 flex flex-col items-center pt-[82px] pb-0 text-center sm:pt-[98px] lg:pt-[clamp(2rem,calc(10svh-30px),8rem)]">
         <motion.p
           {...enter(0.15, 12)}
           className="flex items-center justify-center gap-2.5 text-[0.62rem] font-bold tracking-[0.24em] text-[#171717]/80 uppercase sm:gap-4 sm:text-xs sm:tracking-[0.28em]"
@@ -68,7 +68,7 @@ export default function Hero() {
 
         <motion.p
           {...enter(0.65, 14)}
-          className="mx-auto mt-3 max-w-[850px] text-[0.82rem] leading-[1.65] text-[#555555] sm:mt-4 sm:text-sm lg:text-[0.95rem]"
+          className="mx-auto mt-3 w-full max-w-none whitespace-normal text-center text-[0.82rem] leading-[1.65] text-[#555555] sm:mt-4 sm:text-sm lg:whitespace-nowrap lg:text-[0.95rem]"
         >
           {HERO.description}
         </motion.p>
@@ -86,18 +86,19 @@ export default function Hero() {
           </Link>
         </motion.div>
 
-        <div className="relative z-10 mt-3 flex h-[42svh] min-h-[240px] w-[calc(100%+2.5rem)] shrink-0 items-end justify-center sm:w-[calc(100%+4rem)] lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:h-auto lg:min-h-0 lg:w-full">
-          <motion.img
-            src={studentsCutout}
-            alt="Four students in business attire collaborating around a laptop"
-            fetchPriority="high"
-            decoding="async"
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: EASE, delay: 0.2 }}
-            className="block h-full w-full max-w-[1120px] shrink-0 object-contain object-bottom drop-shadow-[0_8px_10px_rgb(23_23_23/0.08)] lg:h-auto lg:w-[min(80vw,1120px)]"
-          />
-        </div>
+      </div>
+
+      <div className="relative z-10 mt-3 flex w-full shrink-0 items-end justify-center lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:h-full lg:items-end">
+        <motion.img
+          src={studentsCutout}
+          alt="Four students in business attire collaborating around a laptop"
+          fetchPriority="high"
+          decoding="async"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: EASE, delay: 0.2 }}
+          className="hero-students-image block h-auto w-full max-w-[1120px] shrink-0 object-contain object-bottom drop-shadow-[0_8px_10px_rgb(23_23_23/0.08)] lg:max-w-[1400px] lg:w-[min(100%,1400px)]"
+        />
       </div>
     </section>
   )

@@ -1,20 +1,20 @@
 ﻿import { Link } from 'react-router-dom'
 import { SITE } from '../../data/site'
-import navLogo from '../../assets/images/nav-logo.png'
+import businessLogo from '../../assets/images/nav-logo-business-school.png'
 
-/** Créatif SkillHub wordmark. Links home. */
-export default function Logo({ className = '', onClick }) {
+/** Creatif Business School wordmark. Links home. */
+export default function Logo({ className = '', onClick, contained = false, enlarged = false }) {
   return (
     <Link
       to="/"
       onClick={onClick}
       aria-label={`${SITE.name} — home`}
-      className={`inline-flex w-44 items-center p-1 ${className}`}
+      className={`inline-flex w-[180px] shrink-0 items-center ${contained ? 'h-full p-0' : ''} ${className}`}
     >
       <img
-        src={navLogo}
-        alt="Créatif Skill Hub"
-        className="block h-auto w-full object-contain"
+        src={businessLogo}
+        alt="Creatif Business School"
+        className={`block w-full object-contain ${contained ? 'h-full' : 'h-auto'} ${enlarged ? 'lg:scale-125' : ''}`}
       />
     </Link>
   )

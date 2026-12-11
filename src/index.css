@@ -42,6 +42,18 @@
   .container-x {
     @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
   }
+  .footer-logo-frame {
+    position: relative;
+    flex: none;
+    width: 180px;
+    height: 52px;
+    overflow: hidden;
+  }
+  .footer-logo-frame > a {
+    position: absolute;
+    top: -64.7px;
+    left: 0;
+  }
   .eyebrow {
     @apply flex items-center gap-4 text-xs font-semibold tracking-[0.28em] text-ink uppercase sm:text-sm;
   }
@@ -68,6 +80,27 @@
 .testimonial-marquee:hover .testimonial-marquee-track,
 .testimonial-marquee:focus-within .testimonial-marquee-track {
   animation-play-state: paused;
+}
+
+/* Scale the cutout and hero together so its larger faces remain below the CTA. */
+@media (min-width: 1024px) {
+  .hero-section {
+    height: calc(100svh - 54px);
+  }
+
+  .hero-students-image {
+    max-height: 67svh;
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .hero-section {
+    height: calc(100svh - 74px);
+  }
+
+  .hero-students-image {
+    max-height: 45.6svh;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

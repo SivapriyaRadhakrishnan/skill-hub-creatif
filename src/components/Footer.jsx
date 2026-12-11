@@ -17,17 +17,25 @@ export default function Footer() {
   useScrollReveal(ref)
 
   return (
-    <footer ref={ref} className="bg-ink pt-20 text-white">
-      <div className="container-x">
+    <footer ref={ref} className="relative isolate overflow-hidden bg-ink pt-20 text-white">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_8%_24%,rgb(200_18_48/0.94)_0%,rgb(142_0_28/0.72)_30%,rgb(17_17_17/0)_68%)] sm:bg-[radial-gradient(ellipse_at_10%_26%,rgb(200_18_48/0.92)_0%,rgb(142_0_28/0.7)_32%,rgb(17_17_17/0)_72%)]"
+      />
+      <div className="container-x relative z-10">
         <div
           data-reveal-group
-          className="grid gap-12 pb-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr] lg:gap-10"
+          className="grid items-start gap-12 pb-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr] lg:gap-10"
         >
-          <div data-reveal-item>
-            <Logo inverted />
-            <p className="mt-6 max-w-sm text-[0.95rem] leading-relaxed text-white/65">{SITE.description}</p>
-            <p className="mt-6 text-sm text-white/50">
-              Powered by <span className="font-semibold text-white">{SITE.parentCompany}</span>
+          <div data-reveal-item className="flex flex-col items-start justify-start gap-5">
+            <div className="footer-logo-frame">
+              <Logo className="footer-logo-image" />
+            </div>
+            <p className="max-w-sm text-[0.95rem] leading-relaxed text-white/65">
+              Creatif Business School helps learners build future-ready skills in marketing, design, technology and entrepreneurship through practical, expert-led courses.
+            </p>
+            <p className="text-sm text-white/50">
+              Powered by <span className="font-semibold text-white">Creatif Business School</span>
             </p>
           </div>
 
@@ -94,7 +102,7 @@ export default function Footer() {
 
         <div className="flex flex-col items-start justify-between gap-4 border-t border-white/10 py-7 text-sm text-white/50 sm:flex-row sm:items-center">
           <p>
-            © {SITE.copyrightYear} {SITE.name}. Powered by {SITE.parentCompany}.
+            © {SITE.copyrightYear} {SITE.name}. Powered by Creatif Business School.
           </p>
           <button
             type="button"

@@ -21,7 +21,7 @@ export const COURSES = [
       'An entrepreneurship programme that takes you from idea to venture — business thinking, leadership and practical skills to start and run your own business.',
     intro: 'Entrepreneurship and leadership for young founders.',
     description: [
-      'Young CEO is a 26-week entrepreneurship programme from Creatif SkillHub for learners who want to turn ideas into ventures.',
+      'Young CEO is a 26-week entrepreneurship programme from Creatif Business School for learners who want to turn ideas into ventures.',
       'The programme focuses on practical, real-world learning — building the business thinking and leadership skills needed to start and run a business.',
     ],
     level: null,
@@ -41,7 +41,7 @@ export const COURSES = [
       'Learn to design, build and launch modern, responsive websites through hands-on projects guided by working developers.',
     intro: 'Build and ship modern, responsive websites.',
     description: [
-      'Web Development is a 26-week programme from Creatif SkillHub covering how modern websites are designed, built and launched.',
+      'Web Development is a 26-week programme from Creatif Business School covering how modern websites are designed, built and launched.',
       'Learning is hands-on and project-based, so you build real work as you progress through the course.',
     ],
     level: null,
@@ -61,7 +61,7 @@ export const COURSES = [
       'Master the essentials of digital marketing — strategy, social media, content and campaigns — with practical, real-world assignments.',
     intro: 'Digital strategy, social media and performance marketing.',
     description: [
-      'Modern Marketing is a 10-week programme from Creatif SkillHub covering the essentials of digital marketing.',
+      'Modern Marketing is a 10-week programme from Creatif Business School covering the essentials of digital marketing.',
       'The course is built around practical assignments so you can apply what you learn to real marketing work.',
     ],
     level: null,

@@ -32,7 +32,7 @@ export default function FinalCta() {
           >
             {FINAL_CTA.title}
           </h2>
-          <p className="mx-auto mt-6 max-w-xl text-base text-white/85 sm:text-lg">
+          <p className="mx-auto mt-6 w-full max-w-none whitespace-normal text-center text-base text-white/85 sm:text-lg lg:whitespace-nowrap">
             {FINAL_CTA.description}
           </p>
           <Button to={FINAL_CTA.cta.to} variant="light" size="lg" arrow className="mt-10">

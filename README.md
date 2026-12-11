@@ -1,6 +1,6 @@
-# Creatif SkillHub
+# Creatif Business School
 
-Multi-page learning platform website for Creatif SkillHub, powered by Creatif Digital Solutions.
+Multi-page learning platform website for Creatif Business School, powered by Creatif Digital Solutions.
 
 React + Vite, React Router, Tailwind CSS v4, Framer Motion, GSAP ScrollTrigger, Lucide icons.
 
@@ -32,7 +32,7 @@ All copy lives in `src/data/`, separate from the UI:
 | --- | --- |
 | `site.js` | Brand, contact details, nav + footer links, hero copy, final CTA, intro video URL |
 | `courses.js` | Courses, upcoming AI courses, categories, AI Skill Bundle |
-| `about.js` | About page sections, "Why Creatif SkillHub?" items |
+| `about.js` | About page sections, "Why Creatif Business School?" items |
 | `testimonials.js` | Student testimonials (currently placeholders) |
 
 Course fields left empty (`level`, `students`, `outcomes`, `curriculum`, `instructors`) show a
@@ -53,6 +53,6 @@ src/
 ```
 
 The contact form has no backend: on submit it opens the visitor's email app with the message
-addressed to the SkillHub email. Connect a form service later if direct submission is needed.
+addressed to the school contact email. Connect a form service later if direct submission is needed.
 
 Animations respect `prefers-reduced-motion`.
